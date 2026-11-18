@@ -9,6 +9,11 @@
   <img src="https://img.shields.io/badge/license-GPL--3.0--or--later-blue" alt="license">
 </p>
 
+<p align="center">
+  <a href="https://recompstore.com/game/SUB2160"><img src="https://recompstore.com/assets/press/badge-dark.svg" alt="Get it on RecompStore"></a>
+  <a href="https://recompstore.com/dev/melvindevries"><img src="https://recompstore.com/assets/press/verified-dark.svg" alt="Verified developer on RecompStore"></a>
+</p>
+
 **Install, update and patch Retro Rewind for Mario Kart Wii entirely on your PS5, with a controller.**
 
 [Install](#install) · [Usage](#usage) · [Controls](#controls) · [Troubleshooting](#troubleshooting) · [Build](#build-from-source) · [Credits](#credits) · [Donate](#support-the-project)
